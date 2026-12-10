@@ -114,6 +114,37 @@
       font-size:1.08rem;
     }
 
+    .profile-links{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin-top:24px;
+    }
+
+    .profile-links a{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      min-height:44px;
+      padding:8px 13px;
+      border-radius:999px;
+      background:var(--petrol);
+      color:#fff;
+      font-size:.875rem;
+      font-weight:700;
+      text-decoration:none;
+    }
+
+    .profile-links a:hover,
+    .profile-links a:focus-visible{
+      background:var(--petrol-dark);
+    }
+
+    .profile-links a:focus-visible{
+      outline:2px solid var(--petrol-dark);
+      outline-offset:3px;
+    }
+
     .constellation{
       position:relative;
       min-height:520px;
@@ -463,6 +494,16 @@
             Research, publications and digital resources for adult education, democracy,
             social change and artificial intelligence.
           </p>
+          <nav class="profile-links" aria-label="Research profiles and professional network">
+            <a href="https://orcid.org/0000-0002-0781-5435" target="_blank" rel="noopener">ORCID</a>
+            <a href="https://scholar.google.com/citations?user=dHvvGZgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+            <a href="https://www.researchgate.net/profile/Elisabeth-Vanderheiden-2?ev=hdr_xprf" target="_blank" rel="noopener">ResearchGate</a>
+            <a href="https://scholargps.com/scholars/63433807939291/elisabeth-vanderheiden" target="_blank" rel="noopener">ScholarGPS</a>
+            <a href="https://www.rankless.org/authors/elisabeth-vanderheiden" target="_blank" rel="noopener">Rankless</a>
+            <a href="https://scholarlist.org/researcher/0000-0002-0781-5435" target="_blank" rel="noopener">ScholarList</a>
+            <a href="https://www.scopus.com/authid/detail.uri?authorId=57196449528" target="_blank" rel="noopener">Scopus</a>
+            <a href="https://www.linkedin.com/in/elisabeth-vanderheiden-13680646/" target="_blank" rel="noopener">LinkedIn</a>
+          </nav>
         </div>
 
         <div class="constellation" aria-label="Areas of work">
